@@ -221,4 +221,76 @@ The tests are grouped into categories based on functionality and natural user in
    - **Status:** Blocked
 
 ##### **File System Monitoring**
+**Steps:**
+1. Open MyCato Web App and navigate to the file system settings.
+2. Enable monitoring for file system changes.
+3. Perform actions that modify the file system.
+4. Verify the changes are accurately reported.
+   - **Issue:** Monitor File System from Async Modules #67
+   - **Status:** Blocked
+
+##### **Memory Monitoring**
+**Steps:**
+1. Open MyCato Web App and navigate to the memory monitoring settings.
+2. Enable memory monitoring.
+3. Perform various actions using the Cato device.
+4. Verify memory usage is tracked and reported accurately.
+   - **Issue:** Memory Monitoring #31
+
+#### **F. User Interaction Scenarios (6 hours)**
+
+##### **Single Pointer Mode**
+**Steps:**
+1. Set the Cato device to single pointer mode.
+2. Use the pointer to navigate and interact with a Windows, macOS, or iPadOS device.
+3. Perform various tasks such as clicking, dragging, and selecting.
+4. Verify the pointer performs all interactions correctly.
+   - **Issue:** Pointer Routine #9
+
+##### **Dual-Cato Pointer-Clicker Setup**
+**Steps:**
+1. Set up two Cato devices: one for pointer and one for clicker.
+2. Use the pointer to navigate and the clicker to perform clicks.
+3. Perform tasks requiring both pointer and clicker.
+4. Verify the pointer and clicker work seamlessly.
+   - **Issue:** Pointer Routine #9
+
+##### **Gesture Mouse Mode**
+**Steps:**
+1. Set the Cato device to gesture mouse mode.
+2. Configure gestures for mouse actions in MyCato.
+3. Perform the configured gestures.
+4. Verify the gestures perform the corresponding mouse actions accurately.
+   - **Issue:** Gesture Mapping #48
+
+### Documentation and Reporting (3 hours total)
+
+**Steps:**
+1. Record test results and observations in MyCato Web App.
+2. Generate a detailed test report summarizing the outcomes.
+3. Review and analyze the test results.
+4. Prepare defect logs and resolution plans for any issues found.
+
+### Next Steps: Deployment in School Environments
+
+**Steps:**
+1. Conduct pilot tests with persons with upper limb motor impairments and their occupational therapists.
+2. Provide training sessions for occupational therapists and caregivers.
+3. Develop comprehensive user guides and instructional videos.
+4. Establish a feedback loop to gather insights from users and therapists.
+5. Analyze feedback and make necessary adjustments to the device and software.
+6. Plan for regular updates and improvements based on user feedback.
+
+### Presenting Test Outcomes to OTs
+
+**Steps:**
+1. Prepare a test summary report including an executive summary, feature validation, user feedback, accessibility findings, and recommendations.
+2. Create a presentation explaining the purpose of the Cato device, the test process, key findings, and next steps.
+3. Present the findings to occupational therapists, highlighting the benefits and usability for clients with upper limb motor impairments.
+
+This detailed test plan provides accurate and comprehensive steps for each test case, ensuring thorough verification of the Cato device features and preparing for deployment in real-world environments with persons with upper limb motor impairments and their occupational therapists.
+
+---
+
+This combined document should meet the needs of your test engineers and ensure that all test cases are thoroughly planned and executed. If there are any further details or specific adjustments needed, feel free to let me know!
 

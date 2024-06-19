@@ -1,8 +1,5 @@
-Sure, Jay Cee! Here's the complete document combining the detailed test steps and the comprehensive test plan:
 
----
-
-# Comprehensive Test Plan for "Pointer Cleanup" Milestone
+# Comprehensive Test Plan for "Pointer" and "Pointer Cleanup" Milestone
 
 ### Overview
 
@@ -158,7 +155,7 @@ The tests are grouped into categories based on functionality and natural user in
 2. Check the current battery level of the Cato device.
 3. Use the device until the battery level changes.
 4. Verify the battery level reporting is accurate.
-   - **Issue:** Battery Level #50
+   - **Issue:** Battery Level #44
 
 ##### **Sleep and Wakeup**
 **Steps:**
@@ -169,8 +166,8 @@ The tests are grouped into categories based on functionality and natural user in
 5. Verify the device enters and exits sleep mode correctly.
    - **Issues Covered:**
      - Sleep and Indicators #55
-     - Wakeup (Tap) #58
-     - Wakeup (Significant Motion) #59
+     - Wakeup (Tap) #58 (Blocked)
+     - Wakeup (Significant Motion) #59 (Blocked)
    - **Status:** Blocked
 
 ##### **Indicator Light**
@@ -188,7 +185,9 @@ The tests are grouped into categories based on functionality and natural user in
 2. Perform calibration of the IMU.
 3. Move the Cato device in various orientations.
 4. Verify the IMU accurately detects and reports the orientation.
-   - **Issue:** IMU - Working #48
+   - **Issues Covered:**
+     - IMU - Working #48
+     - IMU - Orientation #32
    - **Status:** Blocked
 
 ##### **Self-calibration for Drift Correction**
@@ -263,6 +262,65 @@ The tests are grouped into categories based on functionality and natural user in
 4. Verify the gestures perform the corresponding mouse actions accurately.
    - **Issue:** Gesture Mapping #48
 
+##### **Convert Erase Timeout Cancel to Confirm**
+**Steps:**
+1. Open MyCato Web App and navigate to the device settings.
+2. Perform actions that trigger an erase timeout.
+3. Verify that the device now cancels instead of confirming.
+   - **Issue:** Convert Erase Timeout Cancel to Confirm #57
+
+##### **Peer Selection - Remove Double-Tap to Confirm (Timeout instead)**
+**Steps:**
+1. Open MyCato Web App and navigate to the peer selection settings.
+2. Select a peer device.
+3. Verify that the peer selection is confirmed via timeout instead of double-tap.
+   - **Issue:** Peer Selection - Remove Double-Tap to Confirm (Timeout instead) #60
+
+##### **Validate Compatibility with MyCato**
+**Steps:**
+1. Open MyCato Web App.
+2. Pair the device with MyCato.
+3. Perform various actions to ensure full compatibility.
+4. Verify all MyCato functionalities work as expected.
+   - **Issue:** Validate Compatibility with MyCato #68
+
+##### **Correct Upload Script (Load_Zephyr.sh)**
+**Steps:**
+1. Open the terminal and navigate to the script location.
+2. Run `./Load_Zephyr.sh`.
+3. Verify that the script uploads the firmware correctly.
+   - **Issue:** Correct Upload Script (Load_Zephyr.sh) #69
+
+##### **Event Consolidation / Optimization**
+**Steps:**
+1. Open MyCato Web App.
+2. Navigate to the event management section.
+3. Perform various events to test consolidation and optimization.
+4. Verify events are managed efficiently.
+   - **Issue:** Event Consolidation / Optimization #74
+
+##### **Reset via Button 1 (IRQ)**
+**Steps:**
+1. Press and hold Button 1 on the Cato device.
+2. Observe the device reset.
+3. Verify the device resets and operates correctly.
+   - **Issue:** Reset via Button 1 (IRQ) #73
+
+##### **Boot Behavior on Incorrect Config**
+**Steps:**
+1. Configure the device with incorrect settings.
+2. Power cycle the device.
+3. Observe the boot behavior.
+4. Verify the device handles incorrect configurations properly.
+   - **Issue:** Boot Behavior on Incorrect Config #64
+
+##### **Enhance IMU Capabilities**
+**Steps:**
+1. Open MyCato Web App and navigate to the IMU settings.
+2. Perform advanced motion tests.
+3. Verify the IMU capabilities are enhanced.
+   - **Issue:** Enhance IMU Capabilities #72
+
 ### Documentation and Reporting (3 hours total)
 
 **Steps:**
@@ -288,9 +346,6 @@ The tests are grouped into categories based on functionality and natural user in
 2. Create a presentation explaining the purpose of the Cato device, the test process, key findings, and next steps.
 3. Present the findings to occupational therapists, highlighting the benefits and usability for clients with upper limb motor impairments.
 
-This detailed test plan provides accurate and comprehensive steps for each test case, ensuring thorough verification of the Cato device features and preparing for deployment in real-world environments with persons with upper limb motor impairments and their occupational therapists.
-
 ---
 
-This combined document should meet the needs of your test engineers and ensure that all test cases are thoroughly planned and executed. If there are any further details or specific adjustments needed, feel free to let me know!
-
+This document ensures that all test cases are covered, with detailed steps provided for each test case. If there are any further details or specific adjustments needed, please let me know!

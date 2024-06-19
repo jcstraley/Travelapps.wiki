@@ -348,4 +348,144 @@ The tests are grouped into categories based on functionality and natural user in
 
 ---
 
-This document ensures that all test cases are covered, with detailed steps provided for each test case. If there are any further details or specific adjustments needed, please let me know!
+##Appendix
+
+### Issues Covered in the Test Plan
+
+1. **Pointer Routine #9**
+2. **Idle Conditions #30**
+3. **Active Conditions #29**
+4. **Indicator Light #28**
+5. **Sleep #53**
+6. **Battery Level #44**
+7. **IMU - Working? #48**
+8. **Bluetooth - Connectable #46**
+9. **Bluetooth - Advertising Name #45**
+10. **Bluetooth - Appearance #27**
+11. **Bluetooth - Battery Level #44**
+12. **Self-calibration for Drift Correction #38**
+13. **Validate Computer vs Self-writable Boot Conditions for Zephyr #34**
+14. **HW_UID #33**
+15. **IMU - Orientation #32**
+16. **Watchdog #17**
+17. **Port to XIAO #54**
+18. **Convert Erase Timeout Cancel to Confirm #57**
+19. **Peer Selection - Remove Double-Tap to Confirm (Timeout instead) #60**
+20. **Bluetooth Device Name #65**
+21. **Validate Compatibility with MyCato #68**
+22. **Correct Upload Script (Load_Zephyr.sh) #69**
+23. **Bluetooth NoConn Indicator #70**
+24. **Sleep and Indicators #55**
+25. **DFU -- Code-Only Serial Update #62**
+26. **Event Consolidation / Optimization #74**
+27. **Memory Monitoring #31**
+28. **DFU -- Bluetooth Update #63**
+29. **Reset via Button 1 (IRQ) #73**
+30. **USB Device Name #8**
+31. **Wakeup (Tap) #58**
+32. **Wakeup (Significant Motion) #59**
+33. **FileSystem -- Keep Open During Sleep #61**
+34. **Boot Behavior on Incorrect Config #64**
+35. **Monitor File System from Async Modules #67**
+36. **Bluetooth NoConn Fix #71**
+37. **Enhance IMU Capabilities #72**
+
+### Test Cases Addressing Each Issue
+
+1. **Pointer Routine**
+   - **Issue:** Pointer Routine #9
+
+2. **Idle Conditions**
+   - **Issue:** Idle Conditions #30
+
+3. **Active Conditions**
+   - **Issue:** Active Conditions #29
+
+4. **Indicator Light**
+   - **Issue:** Indicator Light #28
+
+5. **Sleep and Wakeup**
+   - **Issues Covered:** 
+     - Sleep #53
+     - Sleep and Indicators #55
+     - Wakeup (Tap) #58 (Blocked)
+     - Wakeup (Significant Motion) #59 (Blocked)
+
+6. **Battery Level Monitoring**
+   - **Issue:** Battery Level #44
+
+7. **IMU Functionality**
+   - **Issues Covered:** 
+     - IMU - Working? #48
+     - IMU - Orientation #32 (Blocked)
+     - Enhance IMU Capabilities #72
+
+8. **Bluetooth Connectivity**
+   - **Issues Covered:** 
+     - Bluetooth - Connectable #46
+     - Bluetooth - Advertising Name #45
+     - Bluetooth - Appearance #27
+     - Bluetooth - Battery Level #44
+     - Bluetooth Device Name #65
+     - Bluetooth NoConn Indicator #70
+     - Bluetooth NoConn Fix #71
+
+9. **Self-calibration for Drift Correction**
+   - **Issue:** Self-calibration for Drift Correction #38
+
+10. **Watchdog Timer**
+    - **Issue:** Watchdog #17
+
+11. **DFU - Device Firmware Update**
+    - **Issues Covered:** 
+      - DFU -- Code-Only Serial Update #62
+      - DFU -- Bluetooth Update #63 (Blocked)
+
+12. **File System Monitoring**
+    - **Issue:** Monitor File System from Async Modules #67 (Blocked)
+
+13. **Memory Monitoring**
+    - **Issue:** Memory Monitoring #31
+
+14. **Gesture Mapping**
+    - **Issue:** Gesture Mapping #48
+
+15. **Dynamic Mouse Settings**
+    - **Issue:** Dynamic Mouse Settings #47
+
+16. **Convert Erase Timeout Cancel to Confirm**
+    - **Issue:** Convert Erase Timeout Cancel to Confirm #57
+
+17. **Peer Selection - Remove Double-Tap to Confirm (Timeout instead)**
+    - **Issue:** Peer Selection - Remove Double-Tap to Confirm (Timeout instead) #60
+
+18. **Validate Compatibility with MyCato**
+    - **Issue:** Validate Compatibility with MyCato #68
+
+19. **Correct Upload Script (Load_Zephyr.sh)**
+    - **Issue:** Correct Upload Script (Load_Zephyr.sh) #69
+
+20. **Event Consolidation / Optimization**
+    - **Issue:** Event Consolidation / Optimization #74
+
+21. **Reset via Button 1 (IRQ)**
+    - **Issue:** Reset via Button 1 (IRQ) #73
+
+22. **USB Device Name**
+    - **Issue:** USB Device Name #8
+
+23. **Boot Behavior on Incorrect Config**
+    - **Issue:** Boot Behavior on Incorrect Config #64
+
+24. **FileSystem -- Keep Open During Sleep**
+    - **Issue:** FileSystem -- Keep Open During Sleep #61 (Blocked)
+
+25. **Validate Computer vs Self-writable Boot Conditions for Zephyr**
+    - **Issue:** Validate Computer vs Self-writable Boot Conditions for Zephyr #34
+
+26. **HW_UID**
+    - **Issue:** HW_UID #33
+
+27. **Port to XIAO**
+    - **Issue:** Port to XIAO #54
+

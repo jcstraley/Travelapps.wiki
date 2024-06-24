@@ -1,6 +1,3 @@
- Certainly! Here is the PRD content formatted for a Word document:
-
----
 
 ### Product Requirements Document (PRD) for Cato
 
@@ -265,4 +262,3 @@ These metrics provide a comprehensive view of Cato’s performance and user sati
 - In case of emergency, user can send alerts and share location information using predefined gestures.
 - Quick-dial features are available for contacting emergency services or caregivers.
 
-=
